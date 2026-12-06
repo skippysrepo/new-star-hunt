@@ -1,0 +1,95 @@
+{
+ "source": "Bailer-Jones et al. 2021, external.gaiaedr3_distance (ESA Gaia archive)",
+ "rows": [
+  {
+   "n": 1,
+   "gaia_dr3": "2162471812554524416",
+   "r_med_geo_pc": 5604.5386,
+   "r_lo_geo": 3785.5642,
+   "r_hi_geo": 7403.1533,
+   "r_med_photogeo_pc": 4367.9014,
+   "r_lo_photogeo": 3382.952,
+   "r_hi_photogeo": 5824.985
+  },
+  {
+   "n": 2,
+   "gaia_dr3": "2164407262261297792",
+   "r_med_geo_pc": 5152.418,
+   "r_lo_geo": 3738.6394,
+   "r_hi_geo": 7240.7847,
+   "r_med_photogeo_pc": 4428.935,
+   "r_lo_photogeo": 3365.125,
+   "r_hi_photogeo": 5574.5625
+  },
+  {
+   "n": 3,
+   "gaia_dr3": "1972124634433334656",
+   "r_med_geo_pc": 2189.626,
+   "r_lo_geo": 1713.1283,
+   "r_hi_geo": 2932.622,
+   "r_med_photogeo_pc": 1978.0165,
+   "r_lo_photogeo": 1561.2158,
+   "r_hi_photogeo": 2615.3281
+  },
+  {
+   "n": 4,
+   "gaia_dr3": "1977374149623524480",
+   "r_med_geo_pc": 2536.923,
+   "r_lo_geo": 1983.4161,
+   "r_hi_geo": 3653.2874,
+   "r_med_photogeo_pc": 2034.8765,
+   "r_lo_photogeo": 1788.7954,
+   "r_hi_photogeo": 2378.257
+  },
+  {
+   "n": 5,
+   "gaia_dr3": "1978410477987875072",
+   "r_med_geo_pc": 3191.0537,
+   "r_lo_geo": 1850.2576,
+   "r_hi_geo": 5708.3955,
+   "r_med_photogeo_pc": 2691.3152,
+   "r_lo_photogeo": 2281.5664,
+   "r_hi_photogeo": 3651.5798
+  },
+  {
+   "n": 6,
+   "gaia_dr3": "1972053200534430976",
+   "r_med_geo_pc": 4011.8208,
+   "r_lo_geo": 2778.8032,
+   "r_hi_geo": 5717.5815,
+   "r_med_photogeo_pc": 3790.0596,
+   "r_lo_photogeo": 3078.779,
+   "r_hi_photogeo": 4962.986
+  },
+  {
+   "n": 7,
+   "gaia_dr3": "2029280822260039552",
+   "r_med_geo_pc": 2744.094,
+   "r_lo_geo": 2179.6716,
+   "r_hi_geo": 3525.223,
+   "r_med_photogeo_pc": 2770.101,
+   "r_lo_photogeo": 2185.2893,
+   "r_hi_photogeo": 3508.3184
+  },
+  {
+   "n": 8,
+   "gaia_dr3": "1833423647771530496",
+   "r_med_geo_pc": 5111.512,
+   "r_lo_geo": 3557.1707,
+   "r_hi_geo": 7125.1836,
+   "r_med_photogeo_pc": 4061.7515,
+   "r_lo_photogeo": 2944.0698,
+   "r_hi_photogeo": 5878.6025
+  },
+  {
+   "n": 9,
+   "gaia_dr3": "2027877914138701056",
+   "r_med_geo_pc": 8167.8945,
+   "r_lo_geo": 5726.6226,
+   "r_hi_geo": 12726.9,
+   "r_med_photogeo_pc": 9030.3125,
+   "r_lo_photogeo": 7764.479,
+   "r_hi_photogeo": 10489.091
+  }
+ ]
+}

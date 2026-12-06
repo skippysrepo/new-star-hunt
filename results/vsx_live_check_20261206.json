@@ -1,0 +1,125 @@
+{
+ "checked_at_utc": "2026-12-06T06:41:03.907859Z",
+ "service": "AAVSO VSX live API (api.list)",
+ "results": [
+  {
+   "name": "ZTF J211024.66+444731.3",
+   "ra": 317.60275,
+   "dec": 44.79203,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=317.60275&dec=44.79203&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J211214.45+464733.2",
+   "ra": 318.06021,
+   "dec": 46.79255,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=318.06021&dec=46.79255&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J212423.74+460038.0",
+   "ra": 321.09891,
+   "dec": 46.01055,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=321.09891&dec=46.01055&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J213440.37+461109.3",
+   "ra": 323.66821,
+   "dec": 46.18591,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=323.66821&dec=46.18591&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J213657.36+481805.1",
+   "ra": 324.23898,
+   "dec": 48.3014,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=324.23898&dec=48.3014&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J212611.13+453908.6",
+   "ra": 321.54639,
+   "dec": 45.6524,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=321.54639&dec=45.6524&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J195959.15+285551.2",
+   "ra": 299.99646,
+   "dec": 28.9309,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=299.99646&dec=28.9309&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J200459.61+234257.3",
+   "ra": 301.24838,
+   "dec": 23.71593,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=301.24838&dec=23.71593&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "ZTF J194657.63+270018.2",
+   "ra": 296.74011,
+   "dec": 27.00505,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=296.74011&dec=27.00505&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  },
+  {
+   "name": "CONTROL Algol",
+   "ra": 47.04221,
+   "dec": 40.95565,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=47.04221&dec=40.95565&radius=0.00556&format=json",
+   "n": 1,
+   "objects": [
+    {
+     "Name": "bet Per",
+     "AUID": "000-BBF-713",
+     "RA2000": "47.04221",
+     "Declination2000": "40.95567",
+     "ProperMotionRA": "2.9900",
+     "ProperMotionDec": "-1.6600",
+     "VariabilityType": "EA/SD",
+     "Period": "2.867343",
+     "Epoch": "2457675.72",
+     "EclipseDuration": "14",
+     "MaxMag": "2.09 V",
+     "MinMag": "3.30 V",
+     "SpectralType": "B8V+G8III",
+     "Discoverer": "Geminiano Montanari (1669)",
+     "Category": "Variable",
+     "OID": "26202",
+     "Constellation": "Per"
+    }
+   ]
+  },
+  {
+   "name": "CONTROL V1500 Cyg",
+   "ra": 317.8833,
+   "dec": 48.1508,
+   "radius_arcsec": 20,
+   "url": "https://vsx.aavso.org/index.php?view=api.list&ra=317.8833&dec=48.1508&radius=0.00556&format=json",
+   "n": 0,
+   "objects": []
+  }
+ ]
+}

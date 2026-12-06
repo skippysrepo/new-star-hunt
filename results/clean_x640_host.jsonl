@@ -1,0 +1,5 @@
+{"objectid": 640212300003236, "host": "HOST_OK", "d_obs": 0.278, "could_host_unresolved": [], "other": [{"sep": 4.57, "G": 20.783458709716797, "depth_needed": 3.08, "ztf_resolved": true}]}
+{"objectid": 640215400005161, "host": "HOST_OK", "d_obs": 0.11, "could_host_unresolved": [], "other": []}
+{"objectid": 640205300095521, "host": "HOST_AMBIGUOUS", "d_obs": 0.067, "could_host_unresolved": [{"sep": 1.9, "G": 20.404041290283203, "depth_needed": 0.4, "ztf_resolved": false}], "other": []}
+{"objectid": 640202200102299, "host": "HOST_OK", "d_obs": 0.163, "could_host_unresolved": [], "other": [{"sep": 2.96, "G": 20.078317642211914, "depth_needed": 0.94, "ztf_resolved": true}, {"sep": 5.11, "G": 20.253835678100586, "depth_needed": 1.07, "ztf_resolved": true}]}
+{"objectid": 640201300088356, "host": "HOST_OK", "d_obs": 0.135, "could_host_unresolved": [], "other": []}

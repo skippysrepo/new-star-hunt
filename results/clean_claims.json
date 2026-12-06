@@ -1,0 +1,308 @@
+[
+ {
+  "objectid": 769204300067117,
+  "name": "ZTF J211024.66+444731.3",
+  "ra": 317.602753,
+  "dec": 44.79203,
+  "gaia_dr3": "2162471812554524416",
+  "sep": 0.07,
+  "G": 19.01,
+  "bp_rp": 1.62,
+  "plx": 0.028,
+  "plx_err": 0.208,
+  "ruwe": 1.08,
+  "P": 3.450870744227509,
+  "T0": 58220.67469539302,
+  "r_mag": 18.91,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "vizier_coverage": "all-cone complete",
+  "dr4": [
+   [
+    2162471812554524416,
+    0.07477297285513873,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_UNCLEAR",
+   "n_in": 4,
+   "n_out": 8,
+   "median_snr_in": -4.415,
+   "median_ratio_in": 0.76,
+   "median_abs_snr_out": 0.275,
+   "median_abs_snr_out_seeing_matched": 0.38,
+   "dip_offset_arcsec": 2.0615528128088303
+  },
+  "tess": {
+   "verdict": "TESS_CONFIRMED",
+   "fisher_p": 7.875799691843235e-05,
+   "localised": true,
+   "sectors_support": [
+    16,
+    55,
+    56,
+    75,
+    76
+   ],
+   "sectors_contra": []
+  },
+  "evidence": "PIXEL_UNCLEAR (g only, dip map 2.06 arcsec vs 2.0 cap) + TESS_CONFIRMED"
+ },
+ {
+  "objectid": 769208100081280,
+  "name": "ZTF J211214.45+464733.2",
+  "ra": 318.060211,
+  "dec": 46.792553,
+  "gaia_dr3": "2164407262261297792",
+  "sep": 0.15,
+  "G": 18.47,
+  "bp_rp": 1.39,
+  "plx": 0.1,
+  "plx_err": 0.129,
+  "ruwe": 1.09,
+  "P": 14.523318594886788,
+  "T0": 58230.41156117353,
+  "r_mag": 18.48,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "vizier_coverage": "all-cone complete",
+  "dr4": [
+   [
+    2164407262261297792,
+    0.1510754520570203,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 3,
+   "n_out": 43,
+   "median_snr_in": -8.45,
+   "median_ratio_in": 0.78,
+   "median_abs_snr_out": 0.59,
+   "median_abs_snr_out_seeing_matched": 0.59,
+   "dip_offset_arcsec": 0.5
+  },
+  "tess": {
+   "verdict": "TESS_SUPPORT",
+   "fisher_p": 0.001326715490198913,
+   "localised": true,
+   "sectors_support": [
+    55
+   ],
+   "sectors_contra": []
+  },
+  "evidence": "PIXEL_CONFIRMED + TESS_SUPPORT"
+ },
+ {
+  "objectid": 769207400063390,
+  "name": "ZTF J212423.74+460038.0",
+  "ra": 321.098907,
+  "dec": 46.010551,
+  "gaia_dr3": "1972124634433334656",
+  "sep": 0.16,
+  "G": 18.26,
+  "bp_rp": 1.82,
+  "plx": 0.5,
+  "plx_err": 0.117,
+  "ruwe": 1.05,
+  "P": 30.936640452557526,
+  "T0": 58237.53056710211,
+  "r_mag": 18.25,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "vizier_coverage": "all-cone complete",
+  "dr4": [
+   [
+    1972124634433334656,
+    0.16031293690071496,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 8,
+   "n_out": 14,
+   "median_snr_in": -5.785,
+   "median_ratio_in": 0.7949999999999999,
+   "median_abs_snr_out": 0.275,
+   "median_abs_snr_out_seeing_matched": 0.295,
+   "dip_offset_arcsec": 0.7071067811865476
+  },
+  "tess": {
+   "verdict": "TESS_SUPPORT",
+   "fisher_p": 0.006553793563947069,
+   "localised": false,
+   "sectors_support": [
+    56,
+    76
+   ],
+   "sectors_contra": []
+  },
+  "evidence": "PIXEL_CONFIRMED + TESS_SUPPORT"
+ },
+ {
+  "objectid": 769206400031373,
+  "name": "ZTF J213440.37+461109.3",
+  "ra": 323.668213,
+  "dec": 46.185913,
+  "gaia_dr3": "1977374149623524480",
+  "sep": 0.1,
+  "G": 17.97,
+  "bp_rp": 1.52,
+  "plx": 0.442,
+  "plx_err": 0.094,
+  "ruwe": 1.02,
+  "P": 15.681331447644675,
+  "T0": 58230.60691613108,
+  "r_mag": 17.98,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "vizier_coverage": "all-cone complete",
+  "dr4": [
+   [
+    1977374149623524480,
+    0.09891047774822866,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 9,
+   "n_out": 15,
+   "median_snr_in": -6.26,
+   "median_ratio_in": 0.82,
+   "median_abs_snr_out": 0.31,
+   "median_abs_snr_out_seeing_matched": 0.29500000000000004,
+   "dip_offset_arcsec": 0.5
+  },
+  "tess": {
+   "verdict": "TESS_NOT_SEEN",
+   "fisher_p": 0.056582812456851934,
+   "localised": false,
+   "sectors_support": [
+    76,
+    83
+   ],
+   "sectors_contra": [
+    15
+   ]
+  },
+  "evidence": "PIXEL_CONFIRMED"
+ },
+ {
+  "objectid": 769210400021356,
+  "name": "ZTF J213657.36+481805.1",
+  "ra": 324.238983,
+  "dec": 48.301403,
+  "gaia_dr3": "1978410477987875072",
+  "sep": 0.11,
+  "G": 18.94,
+  "bp_rp": 1.57,
+  "plx": 0.569,
+  "plx_err": 0.192,
+  "ruwe": 0.94,
+  "P": 9.066423423578811,
+  "T0": 58223.3134942484,
+  "r_mag": 18.93,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "vizier_coverage": "all-cone truncated; keyword panels + key tables complete",
+  "dr4": [
+   [
+    1978410477987875072,
+    0.10905126437167365,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 6,
+   "n_out": 14,
+   "median_snr_in": -4.26,
+   "median_ratio_in": 0.725,
+   "median_abs_snr_out": 0.595,
+   "median_abs_snr_out_seeing_matched": 0.5,
+   "dip_offset_arcsec": 1.0
+  },
+  "tess": {
+   "verdict": "TESS_NOT_SEEN",
+   "fisher_p": 0.31702347084202703,
+   "localised": false,
+   "sectors_support": [],
+   "sectors_contra": [
+    83
+   ]
+  },
+  "evidence": "PIXEL_CONFIRMED"
+ },
+ {
+  "objectid": 769203100075614,
+  "name": "ZTF J212611.13+453908.6",
+  "ra": 321.546387,
+  "dec": 45.652401,
+  "gaia_dr3": "1972053200534430976",
+  "sep": 0.11,
+  "G": 18.85,
+  "bp_rp": 1.44,
+  "plx": 0.136,
+  "plx_err": 0.182,
+  "ruwe": 1.01,
+  "P": 14.398626043071069,
+  "T0": 58226.85742248241,
+  "r_mag": 18.82,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "vizier_coverage": "all-cone complete",
+  "dr4": [
+   [
+    1972053200534430976,
+    0.11255344483201082,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 19,
+   "n_out": 15,
+   "median_snr_in": -3.72,
+   "median_ratio_in": 0.76,
+   "median_abs_snr_out": 0.45,
+   "median_abs_snr_out_seeing_matched": 0.29,
+   "dip_offset_arcsec": 1.5811388300841898
+  },
+  "tess": {
+   "verdict": "TESS_NOT_SEEN",
+   "fisher_p": 0.09336338413708245,
+   "localised": false,
+   "sectors_support": [],
+   "sectors_contra": []
+  },
+  "evidence": "PIXEL_CONFIRMED"
+ }
+]

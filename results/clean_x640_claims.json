@@ -1,0 +1,167 @@
+[
+ {
+  "objectid": 640215400005161,
+  "name": "ZTF J195959.15+285551.2",
+  "field": 640,
+  "ra": 299.99646,
+  "dec": 28.930899,
+  "gaia_dr3": "2029280822260039552",
+  "sep": 0.09,
+  "G": 17.95,
+  "bp_rp": 1.79,
+  "plx": 0.38,
+  "plx_err": 0.1,
+  "ruwe": 0.98,
+  "P": 3.866695598352651,
+  "T0": 58217.27694933893,
+  "ztf_depth_mag": 0.14,
+  "r_mag": 17.95,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "dr4": [
+   [
+    2029280822260039552,
+    0.09765608482603222,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 20,
+   "n_out": 14,
+   "median_snr_in": -4.87,
+   "median_ratio_in": 0.805,
+   "median_abs_snr_out": 0.44999999999999996,
+   "median_abs_snr_out_seeing_matched": 0.28,
+   "dip_offset_arcsec": 0.7071067811865476
+  },
+  "tess": {
+   "verdict": "TESS_SUPPORT",
+   "fisher_p": 0.004279701067012716,
+   "localised": true,
+   "sectors_support": [
+    14,
+    41,
+    81
+   ],
+   "sectors_contra": [
+    75,
+    82
+   ]
+  },
+  "evidence": "PIXEL_CONFIRMED + TESS_SUPPORT",
+  "vizier_coverage": "all-cone complete",
+  "novel": true
+ },
+ {
+  "objectid": 640202200102299,
+  "name": "ZTF J200459.61+234257.3",
+  "field": 640,
+  "ra": 301.248383,
+  "dec": 23.715927,
+  "gaia_dr3": "1833423647771530496",
+  "sep": 0.11,
+  "G": 18.39,
+  "bp_rp": 1.64,
+  "plx": 0.17,
+  "plx_err": 0.15,
+  "ruwe": 0.97,
+  "P": 7.376912448831743,
+  "T0": 58219.84783692293,
+  "ztf_depth_mag": 0.26,
+  "r_mag": 18.37,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "dr4": [
+   [
+    1833423647771530496,
+    0.11345039815384735,
+    "NON_VARIABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 9,
+   "n_out": 14,
+   "median_snr_in": -4.41,
+   "median_ratio_in": 0.74,
+   "median_abs_snr_out": 0.43,
+   "median_abs_snr_out_seeing_matched": 0.49,
+   "dip_offset_arcsec": 1.0
+  },
+  "tess": {
+   "verdict": "TESS_SUPPORT",
+   "fisher_p": 0.009566274556208457,
+   "localised": false,
+   "sectors_support": [
+    54,
+    81
+   ],
+   "sectors_contra": []
+  },
+  "evidence": "PIXEL_CONFIRMED + TESS_SUPPORT",
+  "vizier_coverage": "all-cone complete",
+  "novel": true
+ },
+ {
+  "objectid": 640212300003236,
+  "name": "ZTF J194657.63+270018.2",
+  "field": 640,
+  "ra": 296.740112,
+  "dec": 27.005049,
+  "gaia_dr3": "2027877914138701056",
+  "sep": 0.13,
+  "G": 18.28,
+  "bp_rp": 2.7,
+  "plx": -0.19,
+  "plx_err": 0.15,
+  "ruwe": 1.24,
+  "P": 16.785401116953913,
+  "T0": 58223.87861829272,
+  "ztf_depth_mag": 0.25,
+  "r_mag": 18.44,
+  "blend": "ON_TARGET",
+  "host": "HOST_OK",
+  "novelty_tier": "CLEAN",
+  "alerce_objects": [],
+  "dr4": [
+   [
+    2027877918469082880,
+    0.138860026086004,
+    "NOT_AVAILABLE",
+    "",
+    false
+   ]
+  ],
+  "pixel": {
+   "verdict": "PIXEL_CONFIRMED",
+   "n_in": 20,
+   "n_out": 15,
+   "median_snr_in": -6.88,
+   "median_ratio_in": 0.745,
+   "median_abs_snr_out": 0.51,
+   "median_abs_snr_out_seeing_matched": 0.15000000000000002,
+   "dip_offset_arcsec": 0.5
+  },
+  "tess": {
+   "verdict": "TESS_NOT_SEEN",
+   "fisher_p": 0.012900116075551065,
+   "localised": false,
+   "sectors_support": [
+    81
+   ],
+   "sectors_contra": []
+  },
+  "evidence": "PIXEL_CONFIRMED + TESS_NOT_SEEN",
+  "vizier_coverage": "all-cone complete",
+  "novel": true
+ }
+]
