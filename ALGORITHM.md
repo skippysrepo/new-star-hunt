@@ -17,6 +17,14 @@ independent data where available. Negative searches have finite coverage. VSX mo
 meets their identification, variability and novelty requirements. The nine-candidate set was emailed for review on
 December 6, 2026; no acknowledgment, catalogue entry or acceptance is claimed.
 
+## Reproducing the retained candidates
+
+The 2026-12-08 [reproducibility packet](REPRODUCE.md) adds image IDs, FITS observation dates, nearest Gaia/SIMBAD
+cone results and Gaia proper-motion propagation. The historical fixed radii below are not per-object uncertainty
+thresholds. A calibrated association test remains pending documented target-position epochs and covariances.
+Only candidate 1 meets the stored TESS confirmation criterion; the other eight rely on a different reduction of
+ZTF exposures, not on a second telescope. Separate exposures and independent pipelines are different claims.
+
 ## 1. Data sources (all public, all free, no account)
 
 | Role | Source | Access that actually worked (Dec 2026) |

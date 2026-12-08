@@ -1,0 +1,8 @@
+{
+  "inputs/nine_candidates_original.csv": "c74d30eb0d1700f987f9765f51c751ed3714a83b38411c65c145a7b6d57cbe4d",
+  "results/clean_diffimg.jsonl": "e74c01b0c3e37f3f92e95bb4946516bb51a2553d8b65df48ff032eb22cc5f35a",
+  "results/clean_x640_diffimg.jsonl": "e257eb400bcde28b9c35c6363bea44e66189be857c1dc97afc6852ed97148d83",
+  "results/reproduction/catalog_queries.json": "9589769335ed44b371a80b3e0ac80d65a30e40367e78f710d6aa50ffc0587673",
+  "results/reproduction/fits_headers.json": "a72306f454868bfb2aeff94c51f3d30646ca338217d8330dd5f4c8755f5a206c",
+  "scripts/reproduction_packet.py": "1d53fbef18e9d788af66cf99593ba82f6f34d9a6d3afd732f6033f7dc22896aa"
+}

@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-12-08T14:18:35.144273+00:00",
+  "candidate": 9,
+  "ztf_objectid": "640212300003236",
+  "lightcurve_url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+296.740112+27.005049+0.0004&BANDNAME=r&FORMAT=csv",
+  "lightcurve_response_sha256": "7b3e86b2fd95a9df9c851b48429e1384cd1a5b03f9185965312b4651b993affd",
+  "photometry_rows_after_exact_oid_and_catflags_filter": 1010,
+  "mjd_min": 58216.5113194,
+  "mjd_max": 60969.1078241,
+  "fresh_cutout_retrieval": "FAILED_HTTP_503_SERVICE_TEMPORARILY_UNAVAILABLE",
+  "archived_cutout_remeasurement": {
+    "objectid": "640212300003236",
+    "checked_cutouts": 35,
+    "verdict": "PIXEL_CONFIRMED",
+    "n_in": 20,
+    "n_out": 15,
+    "median_snr_in": -6.88,
+    "median_ratio_in": 0.745,
+    "median_abs_snr_out": 0.51,
+    "dip_offset_arcsec": 0.5,
+    "median_abs_snr_out_seeing_matched": 0.15000000000000002,
+    "method": "Archived pixels remeasured; original selection and expected flux losses retained"
+  },
+  "qualification": "Archived cutouts remeasured with original selection and expected flux losses; not a blind discovery or independent instrument"
+}

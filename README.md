@@ -11,7 +11,7 @@ complete method, so that you, or your AI, can search another patch and find the 
 
 ## The nine
 
-Min I = T0 + P x E, T0 in heliocentric MJD. Coordinates are J2000 degrees. Distance is the Gaia-based estimate
+Min I = T0 + P x E, T0 in heliocentric MJD. Positions are ICRS degrees; the ZTF catalog position epoch is not established in the retained receipts. Distance is the Gaia-based estimate
 (Bailer-Jones et al. 2021, photogeometric median).
 
 | # | Name | RA | Dec | G mag | Period (days) | T0 (HMJD) | Depth (mag) | Distance (light-years) | Constellation |
@@ -26,14 +26,18 @@ Min I = T0 + P x E, T0 in heliocentric MJD. Coordinates are J2000 degrees. Dista
 | 8 | ZTF J200459.61+234257.3 | 301.24838 | +23.71593 | 18.39 | 7.37691 | 58219.8478 | 0.26 | ~13,200 | Vulpecula |
 | 9 | ZTF J194657.63+270018.2 | 296.74011 | +27.00505 | 18.28 | 16.78540 | 58223.8786 | 0.25 | ~29,500 | Vulpecula |
 
-The same table is in `nine_candidates.csv`. The evidence for each star is in `DISCOVERIES.md` and `results/`.
+The expanded [nine_candidates.csv](nine_candidates.csv) adds observation dates, image IDs, Gaia matches and proper
+motions, SIMBAD cone results and links to every attempted exposure. [REPRODUCE.md](REPRODUCE.md) explains the fields,
+provides archived cutouts and identifies the still-open uncertainty-calibrated association check. The evidence for
+each star is in `DISCOVERIES.md` and `results/`.
 
 **What the evidence shows.** Each candidate has the checks recorded in `ALGORITHM.md`:
 
 - the dip repeats on a fixed period across years of measurements, in independent ZTF fields and bands;
 - the dip is on the target, not a neighbour (blend test, Gaia host test);
 - eight show the eclipse directly in the telescope's raw difference-image pixels, re-measured from scratch; the ninth is
-  confirmed by a second telescope, NASA's TESS, in five separate sectors;
+  confirmed by a second telescope, NASA's TESS, in five supporting sectors. Difference-image photometry uses the same
+  ZTF exposures as the catalog light curve; it is not a second telescope;
 - the retained catalogue and alert checks found no matching variability record; star 5 has incomplete all-catalogue
   VizieR coverage, and star 9 has unavailable DR4 variability information rather than a non-variable classification;
 - none is in the live AAVSO International Variable Star Index (queried 2026-12-06; `results/vsx_live_check_20261206.json`).
@@ -52,21 +56,25 @@ Give your AI agent (any agent that can run code) this repository and say:
 `AGENTS.md` is written for the agent: setup, which commands to run in which order, what each verdict means, and when it is
 allowed to call something a discovery. Everything uses free public data. No telescope, no account, no API key.
 
-## Check one yourself in ten lines
+## Check one yourself
 
-```python
-import io, urllib.parse, urllib.request
-import pandas as pd, matplotlib.pyplot as plt
+Start with **candidate 9, ZTF J194657.63+270018.2**, ZTF object `640212300003236`:
+RA 296.740112°, Dec +27.005049°, period 16.785401116953913 days. Its stored pixel test has
+20 usable in-eclipse exposures on 13 distinct UTC dates from 2018 to 2025. TESS did not confirm this candidate.
 
-ra, dec, P, T0 = 323.668213, 46.185913, 15.681331448, 58230.606916  # star 4
-q = urllib.parse.urlencode({"POS": f"CIRCLE {ra} {dec} 0.0004", "BANDNAME": "r", "FORMAT": "csv"})
-z = pd.read_csv(io.BytesIO(urllib.request.urlopen("https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?" + q).read()))
-z = z[z.catflags == 0]
-phase = ((z.hjd - 2400000.5 - T0) / P + 0.5) % 1 - 0.5
-plt.scatter(phase, z.mag, s=4); plt.gca().invert_yaxis(); plt.xlabel("phase"); plt.ylabel("r mag"); plt.show()
+[REPRODUCE.md](REPRODUCE.md) includes exact-object-ID light-curve code, dated image IDs, direct cutout links and
+all 35 usable archived cutouts (20 in eclipse, 15 out). With the dependencies above installed:
+
+```sh
+python scripts/reproduce_candidate9.py
 ```
 
-The dip at phase zero is the second star passing in front of the first.
+The offline rerun checks the cutout hashes and reproduces `PIXEL_CONFIRMED`, median in-eclipse S/N -6.88 and a
+0.5-arcsecond stacked dip offset. Selection and expected flux losses remain fixed at their original values.
+
+The original novelty searches used fixed radii, not thresholds calibrated to per-object positional uncertainty.
+The new packet propagates Gaia proper motions to dated exposures, but the missing ZTF position epoch and covariance
+remain explicit gaps. A phase-folded dip alone does not establish the binary interpretation or novelty.
 
 ## How the search works
 

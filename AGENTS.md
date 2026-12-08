@@ -56,7 +56,7 @@ NTHREADS=4 python scripts/eb_novelty.py $NSH_WORKDIR/survivors.csv $NSH_WORKDIR/
 ```
 
 Each star gets a tier: `KNOWN` (drop it), `BROKER_ONLY` (in no catalogue, but an automated alert object exists),
-`CLEAN` (no record anywhere) or `ERR` (a query failed: rerun with `NTHREADS=1` until no `ERR` remains; never treat
+`CLEAN` (no relevant record in the searched sources) or `ERR` (a query failed: rerun with `NTHREADS=1` until no `ERR` remains; never treat
 `ERR` as clean).
 
 ## 5. Is the eclipse on this star?
@@ -114,6 +114,15 @@ Report the star's coordinates, period, epoch, depth, the tier, and which test co
 submit it: the AAVSO VSX new-star form needs coordinates, cross-identifications, the period in days, an epoch of minimum
 in HJD, the magnitude range and passband, the variability type (`EA` for a detached eclipser) and a phase-folded light
 curve you made yourself. New submitters are limited to one pending submission, then five stars a week.
+
+## Reproduction and positional matching
+
+For the existing nine candidates, start with `REPRODUCE.md`, `nine_candidates.csv` and
+`results/reproduction/exposures.csv`. `python scripts/reproduce_candidate9.py` re-measures archived cutouts offline.
+For a new claim, record coordinate frame and position epoch, per-object positional uncertainties, catalog epochs,
+proper-motion treatment, retrieval and association radii, and competing neighbors. Do not describe a fixed search
+radius as uncertainty-calibrated. Unknown uncertainties and unmatched bounded cones must remain explicit gaps.
+Do not confuse reprocessing a telescope exposure with confirmation by an independent instrument.
 
 ## 9. Rules
 
